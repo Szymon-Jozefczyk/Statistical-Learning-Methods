@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Środowiska wirtualne
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dane (duże pliki: Git LFS lub DVC, jeśli będą potrzebne w repo)
+data/
+
+# Sekrety i konfiguracja lokalna
+.env
+*.key
+
+# Pliki systemowe i edytorów
+.DS_Store
+Thumbs.db
+.vscode/
