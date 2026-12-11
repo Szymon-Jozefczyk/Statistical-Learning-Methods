@@ -22,3 +22,7 @@ data/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Generated analysis outputs
+/reports/figures/*.png
+/reports/tables/*.csv
